@@ -1,0 +1,12 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(7,7,5,0), prodvers=(7,7,5,0),
+    mask=0x3f, flags=0, OS=0x40004, fileType=1, subtype=0, date=(0,0)),
+  kids=[StringFileInfo([StringTable('040904B0',[
+    StringStruct('CompanyName','Yuvius'),
+    StringStruct('FileDescription','GT7 AutoDaytona'),
+    StringStruct('FileVersion','7.7.5.0'),
+    StringStruct('InternalName','GT7_AutoDaytona'),
+    StringStruct('OriginalFilename','GT7_AutoDaytona.exe'),
+    StringStruct('ProductName','GT7_AutoDaytona'),
+    StringStruct('ProductVersion','7.7.5')])]),
+    VarFileInfo([VarStruct('Translation',[1033,1200])])])

@@ -16,8 +16,15 @@ Automated **Gran Turismo 7 (PS5)** Daytona International Speedway Tri-Oval custo
 - Windows 10 / 11 (64-bit)
 - PlayStation 5 running **Gran Turismo 7** on the same LAN (UDP ports `33739` / `33740`)
 - [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) (Virtual DualShock 4 driver)
-- [Veyra](https://github.com/) (or compatible PS5 Remote Play client forwarding virtual DS4 input)
+- A LAN Remote Play client forwarding virtual DS4 input (see below — **no capture card required**)
 - Python 3.12 (only if running from source; prebuilt Windows `.zip` available in Releases)
+
+### No Capture Card Required (Streaming Client Options)
+
+`GT7_AutoDaytona` does **not** require a hardware capture card. You only need a PC Remote Play client on the same LAN that forwards a ViGEmBus Virtual DualShock 4 to your PS5:
+
+- **Option 1 — Veyra (Recommended)**: Works out of the box with ViGEmBus Virtual DS4. Add `Veyra.exe` and `app\veyra_qml_ui.exe` to your HidHide whitelist.
+- **Option 2 — Legacy PS Remote Play (e.g., v5.5.0)**: Newer official PS Remote Play updates may restrict virtual controllers. Users without Veyra can use a legacy PS Remote Play version compatible with ViGEmBus Virtual DS4 (please obtain it yourself; this repository does **not** host or distribute Sony binaries or patches). Add `RemotePlay.exe` to your HidHide whitelist for background isolation.
 
 ## Recommended Tip: Isolate Virtual DS4 in the Background with HidHide
 

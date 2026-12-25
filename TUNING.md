@@ -27,14 +27,18 @@ To achieve **426,000 CR base / 639,000 CR Clean Race Bonus** per 30-lap race (~*
 
 Used **only when loading into the Custom Race** to keep Performance Points below `300 PP` for maximum payout scaling.
 
-| Item | Reference Value |
+### Parts to Install / Equip on `Low PP` Sheet
+
+| Category | Part / Setting |
 | --- | --- |
-| Car | Honda Beat '91 (Engine Swap: `K20C1-Civic-'20`) |
+| Car & Engine Swap | Honda Beat '91 + **`K20C1-Civic-'20`** Engine Swap (GT Auto / Tuning Shop) |
+| Tires | **Comfort: Hard (CH)** (Front & Rear) |
+| Computer | **Fully Customizable Computer** (Output Adjustment lowered) |
+| Power Limiter | **Power Restrictor** (lowered to drop PP under `300`) |
+| Weight | **Ballast** (added and positioned as needed to drop PP under `300`) |
+| Transmission | **Fully Customizable Racing Transmission** (geared short to help lower PP) |
+| Forced Induction / NOS | **None / Standard** (disable Turbo and Nitrous on this sheet) |
 | Target PP | `<= 300 PP` (verified reference: **`298.58 PP`**) |
-| Tires | Comfort: Hard (Front & Rear) |
-| Power / ECU | Output Adjustment & Power Restrictor lowered to drop PP under `300` |
-| Ballast | Increased as needed to bring PP below `300` |
-| Transmission | Fully Customizable Racing Transmission (geared short to help lower PP) |
 
 > **Safety Check**: `GT7_AutoDaytona` checks pre-race PP when visible and warns/aborts (`low_pp`) if you accidentally try to start the race on the `< 300 PP` sheet instead of switching to `G491`.
 
@@ -44,13 +48,30 @@ Used **only when loading into the Custom Race** to keep Performance Points below
 
 Switch to this sheet on the **Pre-Race menu** after loading the Custom Race.
 
+### Parts to Install (Tuning Shop & GT Auto)
+
+| Category | Required Part |
+| --- | --- |
+| Engine Swap | **`K20C1-Civic-'20`** |
+| Tires | **Racing / Sports** tires (e.g., Racing: Hard / Soft or Sports: Soft, stable for banking wall-ride) |
+| Suspension | **Fully Customizable Suspension** |
+| Differential | **Fully Customizable LSD** |
+| Transmission | **Fully Customizable Racing Transmission** |
+| Computer | **Fully Customizable Computer** (`100%`) |
+| Forced Induction | **High-RPM Turbocharger** + **Anti-Lag System** |
+| Intake & Exhaust | **Racing Air Filter**, **Racing Intercooler**, **Racing Exhaust Manifold**, **Racing Muffler** |
+| Nitrous | **Nitrous System** (required for straightaway boost) |
+| Weight & Body | **Weight Reduction (Stage 1–3)**, **Increase Body Rigidity**, **Racing Brake Kit & Pads** |
+| Aero (GT Auto) | Front / Side / Rear / Wing aero parts recommended for high-speed stability |
+
+### Key Sheet Settings
+
 | Item | Reference Value |
 | --- | --- |
-| Car | Honda Beat '91 (Engine Swap: `K20C1-Civic-'20`) |
 | Reference PP / Power | **`380.51 PP`** / **`564 PS`** |
 | Transmission — 5th Gear | **`0.491`** (sheet top speed **`340 km/h`**) |
 | Nitrous Output | **`50%`** (paired with Custom Race `10x` nitrous duration) |
-| Recommended Tires | Racing / Sports setup stable for wall-ride banking |
+| Power Restrictor / Ballast | `100%` / `0 kg` (full power) |
 
 ### Matching `GT7_AutoDaytona` Beat Profile (`config.example.json`)
 
@@ -75,6 +96,7 @@ Applied to the **Dodge SRT Tomahawk X VGT** in your garage before selecting it a
 | Item | Reference Value |
 | --- | --- |
 | Car | Dodge SRT Tomahawk X VGT |
+| Parts to Install | **None required** (stock car already includes a **Fully Customizable Racing Transmission**) |
 | Role | All 19 AI Rivals (Select from Garage) |
 | Transmission — 7th Gear | **`1.405`** (sheet top speed **`250 km/h`**) |
 | Purpose | Restricts AI cruising speed to `~250 km/h` on Daytona Tri-Oval |
