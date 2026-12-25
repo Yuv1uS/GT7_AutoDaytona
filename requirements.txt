@@ -1,0 +1,5 @@
+PySide6>=6.7.0
+vgamepad>=0.1.0
+pycryptodome>=3.20.0
+keyboard>=0.13.5
+pyinstaller>=6.10.0

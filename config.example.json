@@ -1,0 +1,53 @@
+{
+  "version": "7.7.5",
+  "car": "Beat",
+  "profiles": {
+    "Beat": {
+      "progressive_steer": true,
+      "adaptive_corner": true,
+      "launch_steer_pct": -25.0,
+      "launch_sec": 4.0,
+      "launch_nitrous": true,
+      "straight_steer_pct": 19.3,
+      "corner_steer_pct": -20.0,
+      "corner_entry_ms": 70,
+      "corner_exit_ms": -200,
+      "corner_yaw_enter": 0.055,
+      "corner_yaw_exit": 0.035,
+      "corner_yaw_guard": 0.15,
+      "nitrous_mode": "直道",
+      "nitrous_max_kmh": 315
+    }
+  },
+  "ps5": {
+    "ip": "192.168.1.100",
+    "send_port": 33739,
+    "listen_port": 33740
+  },
+  "stop": {
+    "max_races": 0,
+    "max_credits": 0,
+    "max_minutes": 0,
+    "stop_clock": "",
+    "dry_run": false
+  },
+  "payout": {
+    "default_reward_cr": 639000
+  },
+  "macro": {
+    "short_delay_ms": 250,
+    "long_delay_ms": 1000,
+    "key_hold_ms": 50,
+    "result_max_presses": 100,
+    "replay_max_rounds": 4,
+    "pre_race_max_rounds": 5,
+    "post_race_circle_count": 5,
+    "pre_race_circle_count": 6,
+    "pre_race_left_count": 8,
+    "max_recovery_rounds": 2,
+    "total_restart_timeout_sec": 90.0
+  },
+  "hotkey": {
+    "emergency_stop": "f12"
+  }
+}

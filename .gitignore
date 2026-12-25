@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# PyInstaller builds & release bundles (upload to GitHub Releases instead)
+build/
+build*/
+dist/
+release/
+release*/
+*.zip
+
+# Personal dev notes (not needed in public repo)
+NextRelease.md
+QuickStart.md
+
+# Personal config, runtime logs, traces & SQLite database
+
+config.json
+Trial.json
+Profiles/
+database/
+traces/
+*.log
+*.db
+*.sqlite
+preview.png
+DrivingPreview.png
+StopPreview.png
